@@ -1,6 +1,8 @@
-Hand tracking and gesture models from Google's MediaPipe
+Hand, gesture, body and face models from Google's MediaPipe
 (https://github.com/google-ai-edge/mediapipe), Apache License 2.0; see LICENSE.
 
 Changed: converted from TensorFlow Lite to ONNX with scripts/convert_models.py
-from https://github.com/tommymitch/WebcamPoseToOsc. Source file:
+from https://github.com/tommymitch/WebcamPoseToOsc. Source files:
 https://storage.googleapis.com/mediapipe-models/gesture_recognizer/gesture_recognizer/float16/1/gesture_recognizer.task
+https://storage.googleapis.com/mediapipe-models/pose_landmarker/pose_landmarker_full/float16/1/pose_landmarker_full.task
+https://storage.googleapis.com/mediapipe-models/face_landmarker/face_landmarker/float16/1/face_landmarker.task
